@@ -1,2 +1,4 @@
-# code-applcheckmate
-My first website I made as a argumentative website for Checkm8 iPhone jailbreak
+# obnpr.github.io
+
+*This is a Collage Project, please ignore! 
+(unless you're interested)
